@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Search bar with filters</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="nav">
+            <div class="search_bdr">
+                <label for="search_fld_id" type="button" class="search_icon_bdr search_go_btn" title="Search">
+                    <div class="search_icon_box">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="search_icon_svg">
+                            <path fill-rule="evenodd" d="M11 2.75a8.25 8.25 0 1 0 0 16.5a8.25 8.25 0 0 0 0-16.5M1.25 11c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75s-4.365 9.75-9.75 9.75S1.25 16.385 1.25 11m18.908 8.751a.38.38 0 0 0-.407.407c0 .001.004.027.024.1c.022.084.056.197.108.37c.047.158.078.26.103.336c.026.078.035.093.031.086a.38.38 0 0 0 .544.137c-.007.004.008-.005.067-.06c.059-.056.134-.131.251-.248s.192-.192.247-.25c.047-.05.06-.069.062-.07a.38.38 0 0 0-.137-.541c-.001 0-.022-.01-.087-.032a13 13 0 0 0-.336-.103a15 15 0 0 0-.37-.108a1 1 0 0 0-.1-.024m-1.902.532a1.88 1.88 0 0 1 2.027-2.027c.2.017.442.09.703.168l.072.022l.065.02c.24.07.465.138.635.229a1.88 1.88 0 0 1 .68 2.694c-.107.16-.273.326-.45.503l-.048.048l-.048.048c-.177.177-.343.343-.503.45a1.88 1.88 0 0 1-2.694-.68c-.091-.17-.158-.395-.23-.635l-.02-.065l-.02-.072c-.08-.26-.152-.503-.169-.703" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                </label>
+                <div class="search_box">
+                    <input type="text" inputmode="search" name="search_fld" id="search_fld_id" class="search_fld_cls" placeholder="Filter by name">
+                </div>
+                <label for="search_fld_id" type="button" class="search_icon_bdr search_clr_btn" title="Clear search field">
+                    <div class="search_icon_box">
+                        <svg transform="scale(0.75)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" class="search_icon_svg">
+                            <path d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"/>
+                        </svg>
+                    </div>
+                </label>
+                <label for="filter_tgl_id" type="button" class="search_icon_bdr search_fltr_btn" title="View Filters">
+                    <div class="search_icon_box">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="search_icon_svg">
+                            <path d="M9.25 14a3 3 0 1 1 0 6a3 3 0 0 1 0-6m5-10a3 3 0 1 0 0 6a3 3 0 0 0 0-6m-5.5 2.209a.75.75 0 0 1 0 1.5h-7a.75.75 0 0 1 0-1.5zm6 10a.75.75 0 0 0 0 1.5h7a.75.75 0 0 0 0-1.5zM1 16.959a.75.75 0 0 1 .75-.75h2a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1-.75-.75m20.75-10.75a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5z" />
+                        </svg>
+                    </div>
+                </label>
+            </div>
+            <div class="filter_base">
+                <div class="filter_bcg">
+                    <div class="filter_bdr">
+                        <span class="filter_title">Filter by category</span>
+                        <div class="filter_box">
+                            <button class="filter_item">
+                                <span class="filter_txt">Sweatshirt</span>
+                            </button>
+                            <button class="filter_item">
+                                <span class="filter_txt">Jeans</span>
+                            </button>
+                            <button class="filter_item">
+                                <span class="filter_txt">Shirt</span>
+                            </button>
+                            <button class="filter_item">
+                                <span class="filter_txt">Footwear</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <input type="checkbox" name="filter_tgl_inp" id="filter_tgl_id" class="filter_tgl_cls">
+        </nav>
+
+        <div class="content">
+            <div class="catalog">
+                <div class="ctg_loader">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="ctg_spinner">
+                        <path d="M10.14,1.16a11,11,0,0,0-9,8.92A1.59,1.59,0,0,0,2.46,12,1.52,1.52,0,0,0,4.11,10.7a8,8,0,0,1,6.66-6.61A1.42,1.42,0,0,0,12,2.69h0A1.57,1.57,0,0,0,10.14,1.16Z">
+                            <animateTransform attributeName="transform" dur="0.75s" repeatCount="indefinite" type="rotate" values="0 12 12;360 12 12" />
+                        </path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
