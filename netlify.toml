@@ -1,0 +1,11 @@
+[[redirects]]
+  from = "https://ac-search-bar-w-filters.netlify.app/*"
+  to = "https://search-filter.abcx.fyi/:splat"
+  status = 301
+  force = true
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "frame-ancestors 'self'"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
